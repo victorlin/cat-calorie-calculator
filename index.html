@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calories Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <table id="calorieTable">
+        <thead>
+            <tr>
+                <th></th> <!-- ADD THIS: Empty header for the remove button column -->
+                <th>Label</th>
+                <th>Density</th>
+                <th>Amount</th>
+                <th>Calories</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Rows will be added here dynamically -->
+        </tbody>
+        <tfoot>
+            <tr>
+                <td><button id="addRowBtn">+</button></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><strong id="totalCalories">0.00</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
